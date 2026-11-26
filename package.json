@@ -1,0 +1,39 @@
+{
+  "name": "@cmdless/gx",
+  "description": "Run a package's bin straight from a git repo, cached by commit - npx or dlx for git, workspaces included",
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cmdless/gx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cmdless/gx/issues"
+  },
+  "homepage": "https://github.com/cmdless/gx#readme",
+  "bin": {
+    "gx": "dist/bin.js"
+  },
+  "files": [
+    "dist/",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc"
+  },
+  "dependencies": {
+    "@npmcli/git": "8.0.0",
+    "npm-package-arg": "14.0.0",
+    "pacote": "22.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}
