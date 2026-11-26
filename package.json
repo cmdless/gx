@@ -4,6 +4,10 @@
   "version": "0.0.1",
   "license": "MIT",
   "type": "module",
+  "author": {
+    "name": "Fluttershy",
+    "url": "https://github.com/Fluttershy"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cmdless/gx.git"
